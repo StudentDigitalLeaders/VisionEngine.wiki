@@ -1,0 +1,3 @@
+Welcome to the VisionEngine wiki!
+-
+This is a small wiki page for any common errors you may have with the .TNG engine, or any other problems that cannot be fixed encountered within the program. For your problems, please browse through the 'issues' section. If you want to see the code bases, and other class information like .var file encryptions, go to the 'Information' section. If you don't know where to start, go to the 'FAQ' section.
